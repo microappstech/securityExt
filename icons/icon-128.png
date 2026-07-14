@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .icon-bg { fill: #1e1e1e; }
+      .icon-lock { fill: #007acc; }
+      .icon-shield { fill: #9cdcfe; }
+    </style>
+  </defs>
+  <rect class="icon-bg" width="128" height="128" rx="20"/>
+  <g transform="translate(40, 30)">
+    <!-- Shield -->
+    <path class="icon-shield" d="M24 0L8 10V35C8 50 24 60 24 60C24 60 40 50 40 35V10L24 0Z" stroke="#007acc" stroke-width="2" fill="none"/>
+    <!-- Lock -->
+    <rect class="icon-lock" x="20" y="35" width="8" height="12" rx="1"/>
+    <circle class="icon-lock" cx="24" cy="38" r="1.5"/>
+  </g>
+  <!-- Badge corner -->
+  <circle fill="#f44747" cx="104" cy="24" r="16"/>
+  <text x="104" y="29" font-size="18" font-weight="bold" fill="white" text-anchor="middle">!</text>
+</svg>

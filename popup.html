@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Scanner</title>
+    <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔒 Security Scanner</h1>
+            <p class="subtitle">Analyze this website for vulnerabilities</p>
+        </div>
+
+        <div class="scanner-controls">
+            <button id="quickScanBtn" class="btn btn-primary">⚡ Quick Scan</button>
+            <button id="fullScanBtn" class="btn btn-secondary">🔍 Full Scan</button>
+            <button id="stopBtn" class="btn btn-stop" style="display: none;">⏹ Stop Scan</button>
+        </div>
+
+        <div id="loadingIndicator" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Scanning website...</p>
+            <p class="scan-progress"><span id="progressText">Starting scan...</span></p>
+        </div>
+
+        <div id="resultsContainer" class="results-container" style="display: none;">
+            <div class="result-header">
+                <div class="result-title">
+                    <h2 id="scanUrl"></h2>
+                    <p id="scanTime" class="scan-time"></p>
+                </div>
+                <div class="risk-badge" id="riskBadge"></div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Total Issues</div>
+                    <div class="stat-value" id="totalVulns">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Critical</div>
+                    <div class="stat-value critical" id="criticalCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">High</div>
+                    <div class="stat-value high" id="highCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Medium</div>
+                    <div class="stat-value medium" id="mediumCount">0</div>
+                </div>
+            </div>
+
+            <div id="vulnerabilityList" class="vulnerability-list"></div>
+
+            <button id="exportBtn" class="btn btn-export">📥 Export Report</button>
+        </div>
+
+        <div id="errorContainer" class="error-message" style="display: none;"></div>
+    </div>
+
+    <script src="libs/security-checker.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>

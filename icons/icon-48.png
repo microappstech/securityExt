@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <style>
+      .icon-bg { fill: #1e1e1e; }
+      .icon-shield { fill: #9cdcfe; stroke: #007acc; }
+    </style>
+  </defs>
+  <rect class="icon-bg" width="48" height="48" rx="8"/>
+  <g transform="translate(12, 8)">
+    <path class="icon-shield" d="M12 0L4 6V20C4 30 12 35 12 35C12 35 20 30 20 20V6L12 0Z" stroke-width="1" fill="none"/>
+    <circle cx="12" cy="20" r="3" fill="#007acc"/>
+  </g>
+</svg>
